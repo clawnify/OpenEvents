@@ -7,6 +7,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenEvents)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/event-networking?utm_source=github&utm_medium=readme&utm_campaign=OpenEvents): working internal apps you add to your workspace and adapt to your business.
+
 Your agent goes through a conference's attendee portal, shortlists the people worth meeting, researches each one and drafts a message. You approve every message, and the agent sends exactly what you approved through the event's own chat. An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 Built with **React + Tailwind** on a **Hono API** and a **SQLite** database, with a full OpenAPI surface so an agent can drive it.
