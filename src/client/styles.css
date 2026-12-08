@@ -147,7 +147,7 @@ aside.cn-nav .cn-nav-brand {
   height: 2.5rem;                       /* = the page toolbar, so the rule runs across */
   padding: 0 1rem;
   border-bottom: 1px solid var(--color-border);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;                  /* 14px / 600, the toolbar title's size */
   font-weight: 600;
 }
 aside.cn-nav a.cn-nav-brand:hover { background: rgba(0, 0, 0, 0.03); }

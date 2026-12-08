@@ -131,13 +131,13 @@ export function EventPage({ onChanged }: { onChanged: () => Promise<void> }) {
           </>
         }
       />
-      <nav className="flex h-12 items-end gap-1 overflow-x-auto border-b border-border px-4 md:px-6" aria-label="Event sections">
+      <nav className="flex h-10 items-end gap-1 overflow-x-auto border-b border-border px-4 md:px-6" aria-label="Event sections">
         {TABS.map((t) => (
           <button
             key={t.id}
             onClick={() => setParams(t.id === "people" ? {} : { tab: t.id })}
             aria-current={tab === t.id ? "page" : undefined}
-            className={`flex h-12 shrink-0 items-center gap-1.5 border-b-2 px-2 text-sm font-medium ${
+            className={`flex h-10 shrink-0 items-center gap-1.5 border-b-2 px-2 text-sm font-medium ${
               tab === t.id ? "border-foreground text-foreground" : "border-transparent text-muted-foreground hover:text-foreground"
             }`}
           >
