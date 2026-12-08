@@ -56,7 +56,7 @@ export function AttendeePage({ onChanged }: { onChanged: () => Promise<void> }) 
 
   return (
     <div className="flex min-h-full flex-col">
-      <header className="flex h-14 items-center gap-2 border-b border-border px-4 md:px-6">
+      <header className="flex h-10 items-center gap-2 border-b border-border px-4 md:px-6">
         <Link to={`/events/${event.id}`} className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
           <ChevronLeft size={16} /> {event.name}
         </Link>

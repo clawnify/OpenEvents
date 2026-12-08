@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 /** The page toolbar: identity at the left, actions at the right. */
 export function Toolbar({ icon, title, meta, actions }: { icon?: ReactNode; title: ReactNode; meta?: ReactNode; actions?: ReactNode }) {
   return (
-    <header className="flex min-h-14 flex-wrap items-center gap-3 border-b border-border px-4 py-2 md:px-6">
+    <header className="flex min-h-10 flex-wrap items-center gap-3 border-b border-border px-4 py-1">
       {icon}
-      <h1 className="min-w-0 truncate text-[1.375rem] font-semibold leading-tight">{title}</h1>
+      <h1 className="min-w-0 truncate text-sm font-semibold leading-tight">{title}</h1>
       {meta ? <div className="min-w-0 text-sm text-muted-foreground">{meta}</div> : null}
       <div className="ml-auto flex flex-wrap items-center gap-2">{actions}</div>
     </header>
